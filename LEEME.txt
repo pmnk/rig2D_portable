@@ -1,12 +1,19 @@
 PIM_RIGD2D (prototipo)
 
-Da movimiento a un dibujo 2D por capas y lo guarda en un archivo .pmnk.
+Dibuja un personaje 2D por capas, o abre uno ya hecho, y le da movimiento.
+Lo guarda en un archivo .pmnk.
 
 1. Abre PIM_RIGD2D.exe. No hace falta instalar nada.
 2. Pulsa «Ver un ejemplo», o arrastra a la ventana un PSD o varios PNG del mismo tamaño.
-3. Revisa las capas marcadas en amarillo: su nombre no decía qué eran.
+3. Revisa las capas marcadas con interrogación (¿Cara?): su nombre no decía
+   qué eran.
 4. Mueve el ratón, prueba las expresiones y ajusta cuánto se mueve cada cosa.
-5. Guarda con Ctrl + S.
+5. Guarda con Ctrl + S. La primera vez pide quién lo hizo y qué permites.
+   En «Guardar como…» también puedes sacar el dibujo en PSD.
+
+Para dibujar uno desde cero: pulsa «Nuevo» y, en «Lo que falta», ve pulsando
+cada pieza para crear su capa y pintarla. Con «Mover» pulsas una capa y la
+arrastras a su sitio. Después, pasa a «Animar». Ctrl + Z deshace.
 
 El PSD tiene que estar en RGB, a 8 o 16 bits, con cada parte en su capa.
 ejemplos\chibi.psd sirve de modelo.
