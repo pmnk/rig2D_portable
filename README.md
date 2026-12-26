@@ -1,13 +1,15 @@
-# PIM_RIGD2D (prototipo)
+# PIM_RIG2D (prototipo)
 
-Dibuja un personaje 2D por capas, o abre uno ya hecho, y le da movimiento sin tener que hacer el rigging a mano. Lo guarda en un archivo `.pmnk`. Es gratis y no necesita otros programas.
+Dibuja un personaje 2D por capas, o abre uno ya hecho, y le da movimiento sin tener que hacer el rigging a mano. Lo guarda en un archivo `.pmnk`. Es gratis, no necesita otros programas y está en español, inglés, japonés y chino.
 
-![PIM_RIGD2D con el personaje de ejemplo](captura.png)
+Página y guía: [pmnkvt.com/rig2d](https://pmnkvt.com/rig2d)
+
+![PIM_RIG2D con el personaje de ejemplo](captura.png)
 
 ## Descarga
 
-1. Descarga **[PIM_RIGD2D-v0.0.1-portable.zip](https://github.com/pmnk/rig2D_portable/raw/main/PIM_RIGD2D-v0.0.1-portable.zip)** y descomprímelo.
-2. Abre `PIM_RIGD2D.exe`. No hace falta instalar nada.
+1. Descarga **[PIM_RIG2D-v0.0.2-portable.zip](https://github.com/pmnk/rig2D_portable/raw/main/PIM_RIG2D-v0.0.2-portable.zip)** y descomprímelo.
+2. Abre `PIM_RIG2D.exe`. No hace falta instalar nada.
 3. Pulsa «Ver un ejemplo», arrastra tu dibujo a la ventana o empieza uno con «Nuevo».
 
 Necesita Windows de 64 bits y una tarjeta gráfica con OpenGL 3.3.
@@ -16,9 +18,10 @@ Necesita Windows de 64 bits y una tarjeta gráfica con OpenGL 3.3.
 
 - **Reconoce las capas** de un PSD, o de varios PNG del mismo tamaño, y sabe cómo se mueve cada una.
 - **Mueve el personaje:** gira la cabeza con volumen, balancea el pelo, parpadea, habla y cambia de expresión.
-- **Dibuja desde cero:** pincel, goma, relleno, simetría, capas y deshacer. «Lo que falta» crea cada pieza en su sitio.
+- **Dibuja desde cero:** pincel, goma, relleno, simetría, capas en grupos y deshacer. «Lo que falta» crea cada pieza en su sitio.
 - **Guarda** el modelo en `.pmnk`, con su autor y lo que permite, o el dibujo en `.psd`.
 - **Actualiza** el dibujo desde un PSD cambiado sin perder los ajustes.
+- **Sale en directo** con [VRM Tracker](https://pmnkvt.com) 0.2.6 o posterior: abre el `.pmnk`, lo mueve con tu cámara o con el ratón y lo manda a OBS.
 
 ## Cómo preparar el dibujo
 
@@ -33,6 +36,6 @@ Necesita Windows de 64 bits y una tarjeta gráfica con OpenGL 3.3.
 
 ## Estado
 
-Es una versión de prueba: guarda una copia de tu dibujo original. El programa está solo en español y todavía no sigue la cara con la cámara.
+Es una versión de prueba: guarda una copia de tu dibujo original. Por sí solo no sigue la cara con la cámara: para eso está VRM Tracker.
 
 Licencias de las librerías: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
