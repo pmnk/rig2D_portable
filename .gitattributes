@@ -1,0 +1,6 @@
+* text=auto
+*.psd binary
+*.png binary
+*.exe binary
+*.zip binary
+LEEME.txt text eol=crlf

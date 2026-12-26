@@ -1,0 +1,16 @@
+Rig2D (prototipo)
+
+Da movimiento a un dibujo 2D por capas y lo guarda en un archivo .pmnk.
+
+1. Abre Rig2D.exe. No hace falta instalar nada.
+2. Pulsa «Ver un ejemplo», o arrastra a la ventana un PSD o varios PNG del mismo tamaño.
+3. Revisa las capas marcadas en amarillo: su nombre no decía qué eran.
+4. Mueve el ratón, prueba las expresiones y ajusta cuánto se mueve cada cosa.
+5. Guarda con Ctrl + S.
+
+El PSD tiene que estar en RGB, a 8 o 16 bits, con cada parte en su capa.
+ejemplos\chibi.psd sirve de modelo.
+
+Necesita Windows de 64 bits y una tarjeta gráfica con OpenGL 3.3.
+
+Es una versión de prueba: guarda una copia de tu dibujo original.
