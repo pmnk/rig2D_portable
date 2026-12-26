@@ -1,8 +1,8 @@
-Rig2D (prototipo)
+PIM_RIGD2D (prototipo)
 
 Da movimiento a un dibujo 2D por capas y lo guarda en un archivo .pmnk.
 
-1. Abre Rig2D.exe. No hace falta instalar nada.
+1. Abre PIM_RIGD2D.exe. No hace falta instalar nada.
 2. Pulsa «Ver un ejemplo», o arrastra a la ventana un PSD o varios PNG del mismo tamaño.
 3. Revisa las capas marcadas en amarillo: su nombre no decía qué eran.
 4. Mueve el ratón, prueba las expresiones y ajusta cuánto se mueve cada cosa.

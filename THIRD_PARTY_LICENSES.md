@@ -1,6 +1,6 @@
 # Third-party licenses
 
-Rig2D is built with these open-source libraries. Thank you to their authors.
+PIM_RIGD2D is built with these open-source libraries. Thank you to their authors.
 
 It also contains the Rust standard library (https://github.com/rust-lang/rust, MIT OR Apache-2.0).
 
