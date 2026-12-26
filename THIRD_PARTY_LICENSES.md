@@ -6,6 +6,9 @@ It also contains the Rust standard library (https://github.com/rust-lang/rust, M
 
 | Library | License | Source |
 |---|---|---|
+| MediaPipe Face Landmarker, ONNX conversion by t9749 | Apache-2.0 | https://huggingface.co/t9749/mediapipe-face-landmarker-onnx |
+| MediaPipe, by Google AI Edge (`face_detection.onnx`, `face_landmarks.onnx`, `face_blendshapes.onnx`, canonical face model) | Apache-2.0 | https://github.com/google-ai-edge/mediapipe |
+| ONNX Runtime (`onnxruntime.dll`) | MIT | https://github.com/microsoft/onnxruntime |
 | Sora (font) | OFL-1.1 | https://github.com/sora-xor/sora-font |
 | ab_glyph 0.2.33 | Apache-2.0 | https://github.com/alexheretic/ab-glyph |
 | ab_glyph_rasterizer 0.1.10 | Apache-2.0 | https://github.com/alexheretic/ab-glyph |
@@ -78,16 +81,22 @@ It also contains the Rust standard library (https://github.com/rust-lang/rust, M
 | litemap 0.8.3 | Unicode-3.0 | https://github.com/unicode-org/icu4x |
 | lock_api 0.4.14 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
 | log 0.4.35 | MIT OR Apache-2.0 | https://github.com/rust-lang/log |
+| matrixmultiply 0.3.11 | MIT/Apache-2.0 | https://github.com/bluss/matrixmultiply/ |
 | memchr 2.8.4 | Unlicense OR MIT | https://github.com/BurntSushi/memchr |
 | memoffset 0.9.1 | MIT | https://github.com/Gilnaa/memoffset |
 | miniz_oxide 0.8.9 | MIT OR Zlib OR Apache-2.0 | https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide |
 | miniz_oxide 0.9.1 | MIT OR Zlib OR Apache-2.0 | https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide |
 | moxcms 0.8.2 | BSD-3-Clause OR Apache-2.0 | https://github.com/awxkee/moxcms.git |
 | naga 24.0.0 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu/tree/trunk/naga |
+| ndarray 0.16.1 | MIT OR Apache-2.0 | https://github.com/rust-ndarray/ndarray |
 | nohash-hasher 0.2.0 | Apache-2.0 OR MIT | https://github.com/paritytech/nohash-hasher |
+| num-complex 0.4.6 | MIT OR Apache-2.0 | https://github.com/rust-num/num-complex |
+| num-integer 0.1.47 | MIT OR Apache-2.0 | https://github.com/rust-num/num-integer |
 | num-traits 0.2.19 | MIT OR Apache-2.0 | https://github.com/rust-num/num-traits |
 | once_cell 1.21.4 | MIT OR Apache-2.0 | https://github.com/matklad/once_cell |
 | ordered-float 4.6.0 | MIT | https://github.com/reem/rust-ordered-float |
+| ort 2.0.0-rc.10 | MIT OR Apache-2.0 | https://github.com/pykeio/ort |
+| ort-sys 2.0.0-rc.10 | MIT OR Apache-2.0 | https://github.com/pykeio/ort |
 | owned_ttf_parser 0.25.3 | Apache-2.0 | https://github.com/alexheretic/owned-ttf-parser |
 | parking_lot 0.12.5 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
 | parking_lot_core 0.9.12 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
@@ -99,6 +108,7 @@ It also contains the Rust standard library (https://github.com/rust-lang/rust, M
 | pxfm 0.2.4 | BSD-3-Clause OR Apache-2.0 | https://github.com/awxkee/pxfm |
 | quick-error 2.0.1 | MIT/Apache-2.0 | http://github.com/tailhook/quick-error |
 | raw-window-handle 0.6.2 | MIT OR Apache-2.0 OR Zlib | https://github.com/rust-windowing/raw-window-handle |
+| rawpointer 0.2.1 | MIT/Apache-2.0 | https://github.com/bluss/rawpointer/ |
 | renderdoc-sys 1.1.0 | MIT OR Apache-2.0 | https://github.com/ebkalderon/renderdoc-rs |
 | rfd 0.15.4 | MIT | https://github.com/PolyMeilex/rfd |
 | rustc-hash 1.1.0 | Apache-2.0/MIT | https://github.com/rust-lang-nursery/rustc-hash |
@@ -109,6 +119,7 @@ It also contains the Rust standard library (https://github.com/rust-lang/rust, M
 | serde_json 1.0.157 | MIT OR Apache-2.0 | https://github.com/serde-rs/json |
 | simd-adler32 0.3.10 | MIT | https://github.com/mcountryman/simd-adler32 |
 | smallvec 1.16.7 | MIT OR Apache-2.0 | https://github.com/smallvec/smallvec |
+| smallvec 2.0.0-alpha.10 | MIT OR Apache-2.0 | https://github.com/servo/rust-smallvec |
 | smol_str 0.2.2 | MIT OR Apache-2.0 | https://github.com/rust-analyzer/smol_str |
 | spirv 0.3.0+sdk-1.3.268.0 | Apache-2.0 | https://github.com/gfx-rs/rspirv |
 | stable_deref_trait 1.2.1 | MIT OR Apache-2.0 | https://github.com/storyyeller/stable_deref_trait |
@@ -293,7 +304,7 @@ DEALINGS IN THE FONT SOFTWARE.
 ../LICENSE.MIT
 ````
 
-### ab_glyph 0.2.33, ab_glyph_rasterizer 0.1.10, owned_ttf_parser 0.25.3
+### MediaPipe, MediaPipe Face Landmarker, ONNX conversion, ab_glyph 0.2.33, ab_glyph_rasterizer 0.1.10, owned_ttf_parser 0.25.3
 
 ````text
 Apache License
@@ -1210,7 +1221,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### bitflags 2.13.2, log 0.4.35, num-traits 0.2.19
+### bitflags 2.13.2, log 0.4.35, num-complex 0.4.6, num-integer 0.1.47, num-traits 0.2.19
 
 ````text
 Copyright (c) 2014 The Rust Project Developers
@@ -1270,10 +1281,72 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
+### ndarray 0.16.1
+
+````text
+Copyright (c) 2015 - 2021 Ulrik Sverdrup "bluss",
+			  Jim Turner,
+			  and ndarray developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+````
+
 ### ordered-float 4.6.0
 
 ````text
 Copyright (c) 2015 Jonathan Reem
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+````
+
+### rawpointer 0.2.1
+
+````text
+Copyright (c) 2015
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -1406,6 +1479,38 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+````
+
+### matrixmultiply 0.3.11
+
+````text
+Copyright (c) 2016 - 2023 Ulrik Sverdrup "bluss"
+Copyirhgt (c) 2018 R. Janis Goldschmidt
+Copyright (c) 2021 DutchGhost [constparse.rs]
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
 ````
 
 ### ash 0.38.0+1.3.281
@@ -1642,7 +1747,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### smallvec 1.16.7
+### smallvec 1.16.7, smallvec 2.0.0-alpha.10
 
 ````text
 Copyright (c) 2018 The Servo Project Developers
@@ -2346,6 +2451,20 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
+### ONNX Runtime
+
+````text
+MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+````
+
 ### epaint_default_fonts 0.31.1
 
 ````text
@@ -2588,6 +2707,33 @@ SOFTWARE.
 MIT License
 
 Copyright (c) 2023 dAxpeDDa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+````
+
+### ort 2.0.0-rc.10, ort-sys 2.0.0-rc.10
+
+````text
+MIT License
+
+Copyright (c) 2023-2025 pyke.io
+Copyright (c) 2020 Nicolas Bigaouette
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

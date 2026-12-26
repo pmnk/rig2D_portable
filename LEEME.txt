@@ -18,11 +18,40 @@ arrastras a su sitio. Después, pasa a «Animar». Ctrl + Z deshace.
 Para juntar capas en un grupo: elígelas con Ctrl y clic, y pulsa «Agrupar» o
 Ctrl + G. El grupo se pliega, se oculta y se mueve entero.
 
+En «Animar» hay dos modos. En «Básico» el dibujo se mueve solo. En «Avanzado»
+decides cómo se dobla cada pieza, en tres apartados:
+- Malla y puntos: elige una capa, pulsa «+ Malla» o «+ Cadena» y arrastra los
+  puntos. Con todo en 0, el cambio se ve siempre. Para que solo pase con un
+  movimiento, lleva antes esa acción a un lado (por ejemplo, Giro a 1).
+- Acciones: lo que guarda cada movimiento, y los que inventas tú.
+- Física: di como qué se mueve lo que cuelga (mechón, cola, pendiente...) y
+  pulsa «Sacudir» para probarlo.
+
+Con «Tu cámara», debajo de los dos modos, el personaje se mueve con tu cara, igual
+que lo hará en VRM Tracker: elige la cámara y pulsa «Encender». Se ven los puntos de
+tu cara, no tu imagen. La imagen no se guarda ni sale de tu equipo, y la cámara se
+apaga al quitar la tarjeta, al pasar a «Dibujar» o al cerrar. Necesita la carpeta
+«camara», que viene en el ZIP: déjala junto al programa.
+
+Con «¿Cómo funciona?», también debajo de los dos modos, ves los pasos de cada cosa y un
+clip que los hace. Están también en pmnkvt.com/rig2d/guide
+
 El idioma se cambia arriba a la derecha: español, inglés, japonés o chino.
 El programa lo recuerda.
 
+Al abrir el programa salen los últimos archivos que usaste. Con uno ya abierto,
+están en el reloj, junto a «Abrir…».
+
+El programa copia solo, cada 15 segundos, lo que no has guardado. Si se va la luz o
+se cierra de golpe, al abrirlo te ofrece recuperarlo. Tu archivo solo cambia
+cuando guardas.
+
+Con «Actualizar», arriba a la derecha, busca, descarga e instala la versión
+nueva. Al abrirse pregunta a GitHub si hay una; ahí mismo se puede quitar.
+
 Para usar el personaje en directo, abre su .pmnk con VRM Tracker 0.2.6 o
-posterior (pmnkvt.com), que lo mueve con tu cámara o con el ratón.
+posterior (pmnkvt.com), que lo mueve con tu cámara o con el ratón. Si usa el
+modo «Avanzado», hace falta una versión posterior a la 0.2.6.
 
 El PSD tiene que estar en RGB, a 8 o 16 bits, con cada parte en su capa.
 ejemplos\chibi.psd sirve de modelo.

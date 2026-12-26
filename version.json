@@ -1,0 +1,10 @@
+{
+  "version": "0.0.3",
+  "download_url": "https://raw.githubusercontent.com/pmnk/rig2D_portable/main/PIM_RIG2D-v0.0.3-portable.zip",
+  "notes": {
+    "es": "Modo Avanzado: mallas y cadenas con puntos que mueves tú, acciones propias y física. «Tu cámara» mueve el personaje con tu cara, para ver cómo lo hará VRM Tracker; la imagen no sale de tu equipo. «¿Cómo funciona?» lo explica paso a paso, con clips. La portada enseña los últimos archivos que usaste. El programa busca e instala las versiones nuevas. Y hace una copia automática de lo que no has guardado: si se va la luz, al abrirlo te la ofrece.",
+    "en": "Advanced mode: meshes and chains with points you move yourself, your own actions, and physics. “Your camera” moves the character with your face, so you can see how it will move in VRM Tracker; the picture never leaves your computer. “How does it work?” explains it step by step, with clips. The start screen shows the files you used last. The app now finds and installs new versions. It also keeps an automatic copy of unsaved work: if the power goes out, it offers it back when you open the app.",
+    "ja": "詳細モードを追加しました。ポイントを自分で動かせるメッシュとチェーン、自作のアクション、物理が使えます。「カメラ」を使うと自分の顔でキャラクターを動かし、VRM Tracker での動きを確かめられます（映像はパソコンの外に出ません）。「使い方を見る」では、手順をクリップ付きで確認できます。最初の画面に、最近使ったファイルが表示されます。アプリが新しいバージョンを探してインストールします。保存していない作業は自動でコピーされ、停電などで閉じてしまっても、次に開いたときに復元できます。",
+    "zh": "新增高级模式：可自行移动控制点的网格和骨链、自定义动作以及物理效果。“你的摄像头”可以用你的脸带动角色，提前看到它在 VRM Tracker 中的动作（画面不会离开你的电脑）。“怎么用？”会配合短片逐步讲解。首页会显示最近使用的文件。程序可以查找并安装新版本。未保存的内容会自动备份：如果突然断电，下次打开时可以恢复。"
+  }
+}
